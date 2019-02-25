@@ -1,7 +1,7 @@
 # Reverse Polish notation solution
 
 Reverse Polish notation (RPN), also known as Polish postfix notation or simply postfix notation, is a mathematical notation in which operators follow their operands, in contrast to Polish notation (PN), in which operators precede their operands. It does not need any parentheses as long as each operator has a fixed number of operands.
-In comparison testing of reverse Polish notation with algebraic notation, reverse Polish has been found to lead to faster calculations, for two reasons. Because reverse Polish calculators do not need expressions to be parenthesized, fewer operations need to be entered to perform typical calculations. 
+In comparison testing of reverse Polish notation with algebraic notation, reverse Polish has been found to lead to faster calculations. Because reverse Polish calculators do not need expressions to be parenthesized, fewer operations need to be entered to perform typical calculations. 
 
 The following algorithm produces the same results of the previous one, but the expression is processed from right to left:
 
